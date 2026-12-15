@@ -6,7 +6,7 @@
 
 （复制地址到浏览器中打开）：
 
-App 下载地址：**https://xiaolandj.tv**
+App 下载地址：**https://xiaolandj.net**
 
 ### 网页版地址
 
@@ -37,7 +37,7 @@ App 下载地址：**https://xiaolandj.tv**
 - 建议绑定手机号，防止以后丢失账号。
 - 请勿使用微信、QQ 内置浏览器打开，可能会被拦截。
 - 苹果手机安装后如提示“未受信任的开发者”，请到 设置 → 通用 → VPN与设备管理 中信任后再打开。
-- 认准官方地址 xiaolandj.tv 和 www.xiaolanduanju.com，谨防仿冒网站。
+- 认准官方地址 xiaolandj.net 和 www.xiaolanduanju.com，谨防仿冒网站。
 - 地址如有变更，会第一时间更新在本页面，建议收藏。
 
 [← 返回小蓝项目库](../README.md)
